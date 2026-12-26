@@ -8,6 +8,11 @@ title: 全港購物優惠日誌
 每晚 10 項全港最抵優惠：超市・網購・商場・餐飲・家電。一日一份，向下累積。
 
 
+## [2026-12-27](deals/2026-12-27-shopping-deals.html)　`9 項`
+
+今日 9 項優惠。折扣最狠：kate spade - Reese 單肩手袋 $1,900（38折，原價 $5,000）；入場價最低：開心果仁迷你牛油曲奇 92GM $25；單項慳得最多：kate spade - Reese 大號單肩手袋（慳 $3,850）。
+
+
 ## [2026-12-26](deals/2026-12-26-shopping-deals.html)　`9 項`
 
 今日 9 項優惠。折扣最狠：kate spade - Dumpling 小號手提 / 斜揹兩用手袋 (黑色) $1,700（35折，原價 $4,900）；入場價最低：Elvan Fiorella La Trufa – Dark Cocoa Dusted Truffles 180g $20；單項慳得最多：kate spade - Dumpling 小號手提 / 斜揹兩用手袋 (黑色)（慳 $3,200）。
@@ -285,4 +290,4 @@ title: 全港購物優惠日誌
 
 ---
 
-共 55 日紀錄。
+共 56 日紀錄。
